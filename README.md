@@ -129,4 +129,4 @@ On PowerShell, use `Copy-Item .env.example .env.local`. Alternatively, enter a G
 
 ### Submission Links
 - **Vercel deployment**: Not deployed yet.
-- **GitHub source repository**: Not published from this workspace yet.
+- **GitHub source repository**: https://github.com/EMMADI-SATHWIK/gapfinder-ai
