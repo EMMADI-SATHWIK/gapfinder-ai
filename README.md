@@ -128,5 +128,5 @@ On PowerShell, use `Copy-Item .env.example .env.local`. Alternatively, enter a G
 4. Deploy!
 
 ### Submission Links
-- **Vercel deployment**: Not deployed yet.
+- **Vercel deployment**: https://gapfinder-pc6jx5jlf-emmadi-sathwik.vercel.app
 - **GitHub source repository**: https://github.com/EMMADI-SATHWIK/gapfinder-ai
